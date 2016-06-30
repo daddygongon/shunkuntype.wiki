@@ -199,4 +199,4 @@ speedの成績や練習時間を共有する「あおり」の効果について
 ## 【参考資料】
 
 1. 「陳述記憶・非陳述記憶」, 鈴木 麻希, 藤井 俊勝, 脳科学辞典，https://bsd.neuroinf.jp/wiki/陳述記憶・非陳述記憶 (2016/1/28アクセス).
-1. ![グループヒアリングメモ](Shunkuntype_GroupHearing_20160128.pdf)
+1. [グループヒアリングメモ](Shunkuntype_GroupHearing_20160128.pdf)
