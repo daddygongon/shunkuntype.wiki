@@ -9,7 +9,7 @@
 ## 学習者向け報告書
 
 - [レポート](Shunkuntype_report)
-- [shunkuntype報告書pdf版](shunkun_report.pdf))
+- [shunkuntype報告書pdf版](shunkun_report.pdf)
 
 ## 開発メモ
 
