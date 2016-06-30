@@ -65,9 +65,8 @@ Usage: shunkuntype [options]
 
 
 
-|[[|work.png]]|[[|speed.png]]|
-|:----|:----|
-|練習時間(work.png)|speed結果(speed.png)|
+[](work.png)
+[](speed.png)
 
 グラフの詳しい解説は次節で行う．
 
