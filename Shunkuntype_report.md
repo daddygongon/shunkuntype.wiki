@@ -27,7 +27,7 @@ touch typingの習得においてはスピードよりも運指が重要であ�
 これがactive learningの基本となる．
 
 ## 【方法:使用システムの概要】
-shunkuntypeは拡張子によって振る舞いを制御している．
+shunkuntypeはcommand line interfaceによって振る舞いを制御している．
 
 ### 個別練習操作
 ユーザがtouch typingの練習を行う環境を提供する．
@@ -49,7 +49,7 @@ Usage: shunkuntype [options]
 あおりのために用意された環境が--reviewである．ユーザがsubmitしたデータを集めて，進捗状況の表，およびグラフを作成し，表示する．--reviewの引数としてhtmlあるいはhikiを指定し，'tmp.html’あるいは'tmp.hiki'を作成．
 
 #### reviewの出力例
-以下は，hikiでの出力tmp.hikiを貼り付けた状態．work.png,speed.pngが自動生成されるが，添付ファイルとしてuploadしておく必要がある．
+以下は，hikiでの出力tmp.hikiを貼り付けた状態．work.png,speed.pngが自動生成される．
 - Shunkun typer 2016-01-28 08:45:24 +0900
 
 | |speed[sec]||
@@ -69,7 +69,7 @@ Usage: shunkuntype [options]
 
 |![ ](img/work.png)|![ ](img/speed.png)|
 |:----|:----|
-|練習時間(work.png)|speed結果(speed.png)|
+|練習時間|speed結果|
 
 グラフの詳しい解説は次節で行う．
 
@@ -79,10 +79,10 @@ Usage: shunkuntype [options]
 図はそれぞれの被験者の練習の様子をグラフで示している．
 
 
-
 |![ ](img/work.png)|
 |:----|
 |練習時間の継続状況を示すグラフ．|
+
 
 - 横軸に経過時間を日単位で，縦軸に練習時間を分単位でとっている．
 - 経過時間は現在を０点にして，左方向にマイナスでとっている
