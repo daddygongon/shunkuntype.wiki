@@ -1,22 +1,25 @@
-# 【plotライブラリの導入】
+# Shunkuntypeのコード開発
+## 【plotライブラリの導入】
 webのためのデータ加工において次のような変更を行った．
 - gnuplotライブラリの導入
 - PlotDataクラスの生成
 これにより，
 - 動作の目的別によるファイルの分離
 - 中間ファイルの省略
-などが達成され，記述の簡略化が相当進んだ．詳しくは![](Shunkuntype_Coding_gnuplot),
-![](Shunkuntype_Coding_PlotData)を参照．
+などが達成され，記述の簡略化が相当進んだ．詳しくは[gnuplot](Shunkuntype_Coding_gnuplot),
+[PlotData](Shunkuntype_Coding_PlotData)を参照．
 
-# 【開発途中での使用の問題点】
+## 【開発途中での使用の問題点】
 ユーザーの使用，特に情報の収集をしながら，コードの開発を行った．そのため以下のような不便さが出てきた．
+
 1. どのversionを使用しているかで挙動が少しずつ変わる
 1. どれが最新版かわからない
 1. 最新版の更新をtgzでおこなった
 1. 個人データを残すためcpで必要な書類を上書きする必要がある．
+
 このあたりこそChefの出番なのに，donkeyに不幸な事故が起こって．．．
 
-# 【code記述の基本原則】
+## 【code記述の基本原則】
 動作はすべてrakeで指示するようにしている．これにより，
 - 操作法の一括化，標準化
 - ruby codeの分離
@@ -32,10 +35,10 @@ webのためのデータ加工において次のような変更を行った．
 このcode整理はrubyの基本から逸脱している．これは，「見える化」によりどこに何があるかを明示する整理法に由来している．今後はこの基本原則をCoC化する方策を考える必要がある．
 
 ### 2016/02/14追記 
-このあたりのCoCがgemであることを実感．詳しくは![](Shunkuntype_gemizing)を参照．
+このあたりのCoCがgemであることを実感．詳しくは[ ](Shunkuntype_gemizing)を参照．
 
-# 【directory構造と動作の概要】
-## ユーザ環境
+## 【directory構造と動作の概要】
+### ユーザ環境
 ユーザ環境のdirectory構造は以下の通りである．
 ```tcsh
 ShunkunType
@@ -62,8 +65,8 @@ rake submit  # submit data to dmz0
 rake time    # start time training: one minite drills
 rake view    # view training history: display the finished step table and the graphs
 ```
-動作の詳細は[ユーザマニュアル](TouchTyping)にある．
-## Web集計環境
+動作の詳細は[[ユーザマニュアル|]]にある．
+### Web集計環境
 Web集計環境のdirectory構造は以下の通りである．
 ```tcsh
 Web/
