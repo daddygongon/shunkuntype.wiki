@@ -1,6 +1,4 @@
-# Title:touch typing習得環境shunkuntype
-# author:西谷滋人
-# date:\today
+
 # 【概要】
 Touch typingはprogrammerに必須のスキルである．裏をかえせば，プログラミングが苦手な学生ほど，このスキルが身についていないことが多い．より気にすべきは，ペアプログラミングにおいて熟練者がついた場合，運指がおかしい初心者の手の動きを不快と感じること．あらゆる作業において型が崩れていると親方が叱咤するのに通じる．所作の基本は，成功体験の集大成なのだから．touch typingは正にプログラマの「箸の上げ下ろし」なんだな．
 
@@ -67,7 +65,7 @@ Usage: shunkuntype [options]
 
 
 
-|{{attach_view(work.png)}}|{{attach_view(speed.png)}}|
+|[[|work.png]]|[[|speed.png]]|
 |:----|:----|
 |練習時間(work.png)|speed結果(speed.png)|
 
