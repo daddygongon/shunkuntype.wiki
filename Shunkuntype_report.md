@@ -180,23 +180,24 @@ speedの成績や練習時間を共有する「あおり」の効果について
   - ただし，「クリアできなんだら卒研指導しない」というムチが働いた可能性は大きい．
 - shunkuntypeはその後gemによるcommand line interfaceアプリケーションとして完成．
 - web化が必要かもしれない．
+
 その場合には，
+
 - processingによるGUI
 - 登録グループによる競争の実現
   - 内部の煽りだけでなく，仮想敵を作って「くまさんチーム対うさぎさんチーム」で練習をあおる．
 - dbへのdata移行
   - sshより安全なデータ収集
   - 平文テキスト修正によるチートをなくす
+
 などを考慮して，Railsを用いるのかsinatoraなどでベタで作るのかの検討が必要．
 
-## 【付録】
-<dl>
-<dt>A</dt><dd>[マニュアル](Shunkuntype_manual)</dd>
-<dt>B</dt><dd>[gem化メモ](Shunkuntype_gemizing)</dd>
-<dt>C</dt><dd>[初期版のコード解説](TouchTyping_Coding)</dd>
-</dl>
+## 付録
+1. [マニュアル](Shunkuntype_manual)
+1. [gem化メモ](Shunkuntype_gemizing)
+1. [初期版のコード解説](Shunkuntype_Coding)
 
-## 【参考資料】
+## 参考資料
 
 1. 「陳述記憶・非陳述記憶」, 鈴木 麻希, 藤井 俊勝, 脳科学辞典，https://bsd.neuroinf.jp/wiki/陳述記憶・非陳述記憶 (2016/1/28アクセス).
 1. [グループヒアリングメモ](Shunkuntype_GroupHearing_20160128.pdf)
